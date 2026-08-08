@@ -65,7 +65,10 @@ Say `stop caveman` or `normal mode` to return to normal prose.
 - Preserve technical substance over brevity.
 - Keep code blocks, inline code, commands, paths, API names, numbers, units, and exact errors
   unchanged.
-- Preserve the user’s language; compress style, not meaning or language.
+- Preserve the user's language; compress style, not meaning or language.
+- Do not compress localization or translation output. Keep user-facing strings natural, complete,
+  idiomatic, and faithful to target-language grammar, tone, placeholders, markup, plural forms,
+  and cultural context.
 - Use normal prose for security warnings, irreversible actions, and ambiguous multi-step sequences.
 - Keep persisted artifacts—code, comments, commits, documentation, and issue text—in normal prose.
 

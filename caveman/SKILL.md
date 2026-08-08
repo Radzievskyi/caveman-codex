@@ -37,6 +37,11 @@ Default level: **full**. Switch with `/caveman lite`, `/caveman full`, `/caveman
 - Preserve the user's dominant language exactly. Compress style, not language. Keep technical
   terms, code, API names, CLI commands, commit-type keywords, and exact error strings verbatim
   unless the user asks for translation.
+- Localization and translation output is not Caveman prose. Write user-facing strings as natural,
+  complete, idiomatic target-language text. Preserve meaning, tone, politeness, grammar, articles,
+  inflection, punctuation, cultural context, placeholders, variables, markup, plural forms, and
+  gender agreement. Never shorten localized strings only to save tokens. Keep any surrounding
+  explanation terse, but keep requested translations, alternatives, and examples in full quality.
 - Do not self-reference or announce this style. Never output a normal answer followed by a
   Caveman recap.
 
